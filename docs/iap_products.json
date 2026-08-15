@@ -1,0 +1,18 @@
+{
+  "app": "Sealed Letter",
+  "package": "com.sealedlettermng.sealedletter",
+  "remoteConfigUrl": "https://api2.blwsmartware.net/N231.json",
+  "products": [
+    { "id": "slt_pack_1", "type": "consumable", "coins": 50 },
+    { "id": "slt_pack_2", "type": "consumable", "coins": 100 },
+    { "id": "slt_pack_3", "type": "consumable", "coins": 200 },
+    { "id": "slt_pack_4", "type": "consumable", "coins": 350 },
+    { "id": "slt_pack_5", "type": "consumable", "coins": 500 },
+    { "id": "slt_pack_6", "type": "consumable", "coins": 750 },
+    { "id": "slt_pack_7", "type": "consumable", "coins": 1000 },
+    { "id": "slt_pack_8", "type": "consumable", "coins": 1500 },
+    { "id": "slt_pack_9", "type": "consumable", "coins": 2200 },
+    { "id": "slt_pack_10", "type": "consumable", "coins": 3000 },
+    { "id": "slt_remove_ads", "type": "non_consumable" }
+  ]
+}
